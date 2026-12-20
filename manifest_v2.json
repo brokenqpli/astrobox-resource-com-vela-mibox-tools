@@ -1,0 +1,86 @@
+{
+  "item": {
+    "id": "com.vela.mibox.tools",
+    "restype": "quick_app",
+    "name": "Mibox（预览版）",
+    "description": "简单，实用，快捷的跨时代手环工具箱，拥有多种功能，值得你的拥有！（预览版下单后的顾客，后续正式版免费更新）",
+    "preview": [
+      "media/MiBox-预览2-笔记.png",
+      "media/MiBox-预览3-游戏.png",
+      "media/MiBox-预览1-工具.png"
+    ],
+    "icon": "media/MiBox-图标-128.png",
+    "cover": "media/MiBox-封面-3x2.png",
+    "author": [
+      {
+        "name": "bababoyi",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "商品激活",
+      "url": "https://akiyamaharuka.wwh.us.ci/",
+      "icon": "globe"
+    },
+    {
+      "title": "爱发电主页",
+      "url": "https://afdian.com/a/AkiyamaHaruka",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "0.1.2",
+      "file_name": "downloads/MiBox-0.1.2-band10.rpk",
+      "versionCode": 222
+    },
+    "xmb10nfc": {
+      "version": "0.1.2",
+      "file_name": "downloads/MiBox-0.1.2-band10.rpk",
+      "versionCode": 222
+    },
+    "xmb11": {
+      "version": "0.1.2",
+      "file_name": "downloads/MiBox-0.1.2-band10.rpk",
+      "versionCode": 222
+    },
+    "xmb11nfc": {
+      "version": "0.1.2",
+      "file_name": "downloads/MiBox-0.1.2-band10.rpk",
+      "versionCode": 222
+    },
+    "xmb9": {
+      "version": "0.1.2",
+      "file_name": "downloads/MiBox-0.1.2-band10.rpk",
+      "versionCode": 222
+    },
+    "xmb10p": {
+      "version": "0.1.2",
+      "file_name": "downloads/MiBox-0.1.2-9pro.rpk",
+      "versionCode": 223
+    },
+    "xmb9p": {
+      "version": "0.1.2",
+      "file_name": "downloads/MiBox-0.1.2-9pro.rpk",
+      "versionCode": 223
+    },
+    "xmrw6": {
+      "version": "0.1.2",
+      "file_name": "downloads/MiBox-0.1.2-watch6.rpk",
+      "versionCode": 224
+    },
+    "xmrw5xring": {
+      "version": "0.1.2",
+      "file_name": "downloads/MiBox-0.1.2-watch6.rpk",
+      "versionCode": 224
+    },
+    "xmrw5": {
+      "version": "0.1.2",
+      "file_name": "downloads/MiBox-0.1.2-watch6.rpk",
+      "versionCode": 224
+    }
+  },
+  "ext": {}
+}
